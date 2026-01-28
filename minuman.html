@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Helvetia Kuliner - Minuman</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="d-flex flex-column min-vh-100">
+
+    <nav class="navbar navbar-expand-lg sticky-top" style="background: linear-gradient(90deg, #a34100, #de7d27); box-shadow: 0 4px 15px rgba(0,0,0,0.1);">
+        <div class="container">
+            <a class="navbar-brand text-white fw-bold fs-3" href="index.html">
+                <i class="fas fa-utensils me-2"></i>Helvetia Kuliner
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon" style="filter: invert(1);"></span>
+            </button>
+            <div class="collapse navbar-collapse justify-content-center" id="navbarNav">
+                <ul class="navbar-nav">
+                    <li class="nav-item"><a class="nav-link text-white opacity-75 hover-white" href="index.html">Beranda</a></li>
+                    <li class="nav-item"><a class="nav-link text-white opacity-75 hover-white" href="makanan.html">Makanan</a></li>
+                    
+                    <li class="nav-item"><a class="nav-link text-white fw-semibold active" href="minuman.html">Minuman</a></li>
+                    
+                    <li class="nav-item"><a class="nav-link text-white opacity-75 hover-white" href="dessert.html">Dessert</a></li>
+                    <li class="nav-item"><a class="nav-link text-white opacity-75 hover-white" href="promosi.html">Promosi</a></li>
+                </ul>
+            </div>
+             <div class="d-flex align-items-center search-box-container ms-auto">
+                <input id="inputPencarian" class="form-control search-box" type="search" placeholder="Cari minuman..." 
+                       style="border-radius: 30px; border: none; box-shadow: 0 2px 5px rgba(0,0,0,0.1);">
+                <i class="fas fa-microphone search-mic-icon" style="color: #A65A31;"></i>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container mt-4">
+        <h1 class="page-title">Rekomendasi Minuman Terbaik !</h1>
+
+        <div class="d-flex justify-content-end mb-4">
+            <button id="btnFilterOpen" class="btn-filter-toggle">
+                <i class="far fa-clock"></i> Hanya yang Buka Sekarang
+            </button>
+        </div>
+
+        <div class="row">
+            
+            <div class="col-md-6 col-lg-4 col-xl-3 search-item mb-4">
+                <div class="kuliner-card-wrapper">
+                    <img src="images/jus-martabe,jpg.jpg" alt="Jus Martabe" class="kuliner-img-circle">
+                    <div class="thumbs-up-icon"><i class="fas fa-thumbs-up"></i></div>
+                    <div class="kuliner-card-body">
+                        <div class="card-food-title">Jus Martabe</div>
+                        <div class="card-shop-name">Jus True</div>
+                        <a href="https://www.google.com/maps/search/?api=1&query=Jus+True+Medan" target="_blank" style="text-decoration: none; color: inherit;">
+                            <div class="card-address mb-3">
+                                <i class="fas fa-map-marker-alt me-1" style="color: #FAD47D;"></i>
+                                Jl. Pantai Timur No.4-2, Cinta Damai
+                            </div>
+                        </a>
+                        <button class="btn btn-light w-100 fw-bold btn-detail" style="border-radius: 20px; color: #A65A31;" data-menu="Jus Martabe Khas: Rp 15.000<br>Jus Terong Belanda: Rp 13.000<br>Jus Markisa: Rp 15.000" data-jam="Buka: 09.00 - 22.00 WIB"><i class="fas fa-utensils me-2"></i>Lihat Menu & Harga</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-4 col-xl-3 search-item mb-4">
+                <div class="kuliner-card-wrapper">
+                     <img src="images/alpukat-kocok.jpg" alt="Alpukat Kocok" class="kuliner-img-circle">
+                    <div class="thumbs-up-icon"><i class="fas fa-thumbs-up"></i></div>
+                    <div class="kuliner-card-body">
+                        <div class="card-food-title">Alpukat Kocok</div>
+                        <div class="card-shop-name">Pokat Kocok Bu Iyah</div>
+                        <a href="https://www.google.com/maps/search/?api=1&query=Pokat+Kocok+Bu+Iyah+Medan" target="_blank" style="text-decoration: none; color: inherit;">
+                            <div class="card-address mb-3">
+                                <i class="fas fa-map-marker-alt me-1" style="color: #FAD47D;"></i>
+                                Jl. Kl. Yos Sudarso, Glugur Kota
+                            </div>
+                        </a>
+                        <button class="btn btn-light w-100 fw-bold btn-detail" style="border-radius: 20px; color: #A65A31;" data-menu="Pokat Kocok Original: Rp 15.000<br>Pokat Kocok Coklat: Rp 18.000<br>Pokat Kocok Milo: Rp 20.000" data-jam="Buka: 11.00 - 18.00 WIB"><i class="fas fa-utensils me-2"></i>Lihat Menu & Harga</button>
+                    </div>
+                </div>
+            </div>
+
+             <div class="col-md-6 col-lg-4 col-xl-3 search-item mb-4">
+                <div class="kuliner-card-wrapper">
+                     <img src="images/kopi-mandailing.jpg" alt="Kopi Mandailing" class="kuliner-img-circle">
+                    <div class="thumbs-up-icon"><i class="fas fa-thumbs-up"></i></div>
+                    <div class="kuliner-card-body">
+                        <div class="card-food-title">Kopi Mandailing</div>
+                        <div class="card-shop-name">Mandheling Coffee</div>
+                        <a href="https://www.google.com/maps/search/?api=1&query=Mandheling+Coffee+Medan" target="_blank" style="text-decoration: none; color: inherit;">
+                            <div class="card-address mb-3">
+                                <i class="fas fa-map-marker-alt me-1" style="color: #FAD47D;"></i>
+                                Jl. Sutomo No. 007, Pusat Pasar
+                            </div>
+                        </a>
+                        <button class="btn btn-light w-100 fw-bold btn-detail" style="border-radius: 20px; color: #A65A31;" data-menu="Kopi Arabica: Rp 25.000<br>Kopi Robusta: Rp 15.000<br>Sanger Panas: Rp 12.000" data-jam="Buka: 07.00 - 23.00 WIB"><i class="fas fa-utensils me-2"></i>Lihat Menu & Harga</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-4 col-xl-3 search-item mb-4">
+                <div class="kuliner-card-wrapper">
+                     <img src="images/badak.jpg" alt="Badak" class="kuliner-img-circle">
+                    <div class="thumbs-up-icon"><i class="fas fa-thumbs-up"></i></div>
+                    <div class="kuliner-card-body">
+                        <div class="card-food-title">Badak</div>
+                        <div class="card-shop-name">BPK Tessalonika</div>
+                        <a href="https://www.google.com/maps/search/?api=1&query=BPK+Tessalonika+Medan" target="_blank" style="text-decoration: none; color: inherit;">
+                            <div class="card-address mb-3">
+                                <i class="fas fa-map-marker-alt me-1" style="color: #FAD47D;"></i>
+                                Jl. Jamin Ginting No. 103, Medan
+                            </div>
+                        </a>
+                        <button class="btn btn-light w-100 fw-bold btn-detail" style="border-radius: 20px; color: #A65A31;" data-menu="Badak Dingin: Rp 15.000<br>Badak Susu: Rp 18.000<br>Teh Manis Dingin: Rp 7.000" data-jam="Buka: 10.00 - 21.00 WIB"><i class="fas fa-utensils me-2"></i>Lihat Menu & Harga</button>
+                    </div>
+                </div>
+            </div>
+
+             <div class="col-md-6 col-lg-4 col-xl-3 search-item mb-4">
+                <div class="kuliner-card-wrapper">
+                    <img src="images/cendol-durian.jpg" alt="Cendol Durian" class="kuliner-img-circle">
+                    <div class="thumbs-up-icon"><i class="fas fa-thumbs-up"></i></div>
+                    <div class="kuliner-card-body">
+                        <div class="card-food-title">Cendol Durian</div>
+                        <div class="card-shop-name">Panglima Cendol</div>
+                        <a href="https://www.google.com/maps/search/?api=1&query=Panglima+Cendol+Medan" target="_blank" style="text-decoration: none; color: inherit;">
+                            <div class="card-address mb-3">
+                                <i class="fas fa-map-marker-alt me-1" style="color: #FAD47D;"></i>
+                                Jl. Karya Wisata No. 92, Johor
+                            </div>
+                        </a>
+                        <button class="btn btn-light w-100 fw-bold btn-detail" style="border-radius: 20px; color: #A65A31;" data-menu="Cendol Durian: Rp 25.000<br>Cendol Original: Rp 15.000<br>Cendol Nangka: Rp 18.000" data-jam="Buka: 11.00 - 22.00 WIB"><i class="fas fa-utensils me-2"></i>Lihat Menu & Harga</button>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="col-md-6 col-lg-4 col-xl-3 search-item mb-4">
+                <div class="kuliner-card-wrapper">
+                     <img src="images/bandrek-susu.jpg" alt="Bandrek Susu" class="kuliner-img-circle">
+                    <div class="thumbs-up-icon"><i class="fas fa-thumbs-up"></i></div>
+                    <div class="kuliner-card-body">
+                        <div class="card-food-title">Bandrek Susu</div>
+                        <div class="card-shop-name">Bandrek Sorbat</div>
+                        <a href="https://www.google.com/maps/search/?api=1&query=Bandrek+Sorbat+Medan" target="_blank" style="text-decoration: none; color: inherit;">
+                            <div class="card-address mb-3">
+                                <i class="fas fa-map-marker-alt me-1" style="color: #FAD47D;"></i>
+                                Jl. Gatot Subroto No. 148, Sekip
+                            </div>
+                        </a>
+                        <button class="btn btn-light w-100 fw-bold btn-detail" style="border-radius: 20px; color: #A65A31;" data-menu="Bandrek Susu Telur: Rp 18.000<br>Bandrek Biasa: Rp 10.000<br>Teh Susu: Rp 12.000" data-jam="Buka: 17.00 - 01.00 WIB"><i class="fas fa-utensils me-2"></i>Lihat Menu & Harga</button>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="col-md-6 col-lg-4 col-xl-3 search-item mb-4">
+                <div class="kuliner-card-wrapper">
+                     <img src="images/teh-susu-telor.jpg" alt="Teh Susu Telur" class="kuliner-img-circle">
+                    <div class="thumbs-up-icon"><i class="fas fa-thumbs-up"></i></div>
+                    <div class="kuliner-card-body">
+                        <div class="card-food-title">Teh Susu Telur</div>
+                        <div class="card-shop-name">Warkop Agam Gaperta</div>
+                        <a href="https://www.google.com/maps/search/?api=1&query=Warkop+Agam+Gaperta" target="_blank" style="text-decoration: none; color: inherit;">
+                            <div class="card-address mb-3">
+                                <i class="fas fa-map-marker-alt me-1" style="color: #FAD47D;"></i>
+                                Jl. Gaperta Ujung No. 28, Tj. Gusta
+                            </div>
+                        </a>
+                        <button class="btn btn-light w-100 fw-bold btn-detail" style="border-radius: 20px; color: #A65A31;" data-menu="TST (Teh Susu Telur): Rp 13.000<br>TST Jumbo: Rp 16.000<br>Kopi Susu: Rp 10.000" data-jam="Buka: 24 Jam"><i class="fas fa-utensils me-2"></i>Lihat Menu & Harga</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-4 col-xl-3 search-item mb-4">
+                <div class="kuliner-card-wrapper">
+                     <img src="images/sirup-markisah.jpg" alt="Sirup Markisah" class="kuliner-img-circle">
+                    <div class="thumbs-up-icon"><i class="fas fa-thumbs-up"></i></div>
+                    <div class="kuliner-card-body">
+                        <div class="card-food-title">Sirup Markisa</div>
+                        <div class="card-shop-name">Sirup Markisa Medan</div>
+                        <a href="https://www.google.com/maps/search/?api=1&query=Pusat+Markisa+Medan" target="_blank" style="text-decoration: none; color: inherit;">
+                            <div class="card-address mb-3">
+                                <i class="fas fa-map-marker-alt me-1" style="color: #FAD47D;"></i>
+                                Jl. Abdul Sani Mutholib, Marelan
+                            </div>
+                        </a>
+                        <button class="btn btn-light w-100 fw-bold btn-detail" style="border-radius: 20px; color: #A65A31;" data-menu="Sirup Markisa (Kecil): Rp 35.000<br>Sirup Markisa (Besar): Rp 65.000<br>Sirup Terong Belanda: Rp 35.000" data-jam="Buka: 08.00 - 18.00 WIB"><i class="fas fa-utensils me-2"></i>Lihat Menu & Harga</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-4 col-xl-3 search-item mb-4">
+                <div class="kuliner-card-wrapper">
+                    <img src="images/avocado-coffee.jpg" alt="Avocado Coffee" class="kuliner-img-circle">
+                    <div class="thumbs-up-icon"><i class="fas fa-thumbs-up"></i></div>
+                    <div class="kuliner-card-body">
+                        <div class="card-food-title">Avocado Coffee</div>
+                        <div class="card-shop-name">Macehat Coffee</div>
+                        <a href="https://www.google.com/maps/search/?api=1&query=Macehat+Coffee+Medan" target="_blank" style="text-decoration: none; color: inherit;">
+                            <div class="card-address mb-3">
+                                <i class="fas fa-map-marker-alt me-1" style="color: #FAD47D;"></i>
+                                Jl. Karo No. 20, Petisah Tengah
+                            </div>
+                        </a>
+                        <button class="btn btn-light w-100 fw-bold btn-detail" style="border-radius: 20px; color: #A65A31;" data-menu="Avocado Coffee: Rp 45.000<br>Filter Coffee: Rp 35.000<br>Chocolate Rum: Rp 40.000" data-jam="Buka: 10.30 - 18.00 WIB"><i class="fas fa-utensils me-2"></i>Lihat Menu & Harga</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-4 col-xl-3 search-item mb-4">
+                <div class="kuliner-card-wrapper">
+                    <img src="images/es-campur.jpg" alt="Es Campur" class="kuliner-img-circle">
+                    <div class="thumbs-up-icon"><i class="fas fa-thumbs-up"></i></div>
+                    <div class="kuliner-card-body">
+                        <div class="card-food-title">Es Campur</div>
+                        <div class="card-shop-name">Es Campur Amo</div>
+                        <a href="https://www.google.com/maps/search/?api=1&query=Es+Campur+Amo+Medan" target="_blank" style="text-decoration: none; color: inherit;">
+                            <div class="card-address mb-3">
+                                <i class="fas fa-map-marker-alt me-1" style="color: #FAD47D;"></i>
+                                Jl. Sei Batang Hari, Babura
+                            </div>
+                        </a>
+                        <button class="btn btn-light w-100 fw-bold btn-detail" style="border-radius: 20px; color: #A65A31;" data-menu="Es Campur Spesial: Rp 20.000<br>Es Teler: Rp 22.000<br>Es Koteng: Rp 18.000" data-jam="Buka: 11.00 - 18.00 WIB"><i class="fas fa-utensils me-2"></i>Lihat Menu & Harga</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-4 col-xl-3 search-item mb-4">
+                <div class="kuliner-card-wrapper">
+                    <img src="images/es-jagung.jpg" alt="Es Jagung" class="kuliner-img-circle">
+                    <div class="thumbs-up-icon"><i class="fas fa-thumbs-up"></i></div>
+                    <div class="kuliner-card-body">
+                        <div class="card-food-title">Es Jagung</div>
+                        <div class="card-shop-name">Es Jagung Kalimantan</div>
+                        <a href="https://www.google.com/maps/search/?api=1&query=Es+Jagung+Kalimantan+Medan" target="_blank" style="text-decoration: none; color: inherit;">
+                            <div class="card-address mb-3">
+                                <i class="fas fa-map-marker-alt me-1" style="color: #FAD47D;"></i>
+                                Jl. Semarang, Pasar Baru, Medan
+                            </div>
+                        </a>
+                        <button class="btn btn-light w-100 fw-bold btn-detail" style="border-radius: 20px; color: #A65A31;" data-menu="Es Jagung Spesial: Rp 15.000<br>Es Koteng: Rp 15.000<br>Es Shanghai: Rp 18.000" data-jam="Buka: 16.00 - 23.00 WIB"><i class="fas fa-utensils me-2"></i>Lihat Menu & Harga</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-4 col-xl-3 search-item mb-4">
+                <div class="kuliner-card-wrapper">
+                    <img src="images/teh-tarik.jpg" alt="Teh Tarik" class="kuliner-img-circle">
+                    <div class="thumbs-up-icon"><i class="fas fa-thumbs-up"></i></div>
+                    <div class="kuliner-card-body">
+                        <div class="card-food-title">Teh Tarik</div>
+                        <div class="card-shop-name">Warkop Elisabeth</div>
+                        <a href="https://www.google.com/maps/search/?api=1&query=Warkop+Elisabeth+Medan" target="_blank" style="text-decoration: none; color: inherit;">
+                            <div class="card-address mb-3">
+                                <i class="fas fa-map-marker-alt me-1" style="color: #FAD47D;"></i>
+                                Jl. H. Misbah, Jati, Medan Maimun
+                            </div>
+                        </a>
+                        <button class="btn btn-light w-100 fw-bold btn-detail" style="border-radius: 20px; color: #A65A31;" data-menu="Teh Tarik Dingin: Rp 12.000<br>Indomie Bangladesh: Rp 15.000<br>Roti Tisu: Rp 20.000" data-jam="Buka: 18.00 - 02.00 WIB"><i class="fas fa-utensils me-2"></i>Lihat Menu & Harga</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-4 col-xl-3 search-item mb-4">
+                <div class="kuliner-card-wrapper">
+                    <img src="images/sop-buah.jpg" alt="Sop Buah" class="kuliner-img-circle">
+                    <div class="thumbs-up-icon"><i class="fas fa-thumbs-up"></i></div>
+                    <div class="kuliner-card-body">
+                        <div class="card-food-title">Sop Buah</div>
+                        <div class="card-shop-name">Sop Buah Wahidin</div>
+                        <a href="https://www.google.com/maps/search/?api=1&query=Sop+Buah+Wahidin+Medan" target="_blank" style="text-decoration: none; color: inherit;">
+                            <div class="card-address mb-3">
+                                <i class="fas fa-map-marker-alt me-1" style="color: #FAD47D;"></i>
+                                Jl. Wahidin, Pandau Hulu II
+                            </div>
+                        </a>
+                        <button class="btn btn-light w-100 fw-bold btn-detail" style="border-radius: 20px; color: #A65A31;" data-menu="Sop Buah Segar: Rp 18.000<br>Sop Buah Durian: Rp 25.000<br>Jus Alpukat: Rp 15.000" data-jam="Buka: 11.00 - 22.00 WIB"><i class="fas fa-utensils me-2"></i>Lihat Menu & Harga</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-4 col-xl-3 search-item mb-4">
+                <div class="kuliner-card-wrapper">
+                    <img src="images/kopi-o.jpg" alt="Kopi O" class="kuliner-img-circle">
+                    <div class="thumbs-up-icon"><i class="fas fa-thumbs-up"></i></div>
+                    <div class="kuliner-card-body">
+                        <div class="card-food-title">Kopi O</div>
+                        <div class="card-shop-name">Kopi Tiam Ong</div>
+                        <a href="https://www.google.com/maps/search/?api=1&query=Kopi+Tiam+Ong+Medan" target="_blank" style="text-decoration: none; color: inherit;">
+                            <div class="card-address mb-3">
+                                <i class="fas fa-map-marker-alt me-1" style="color: #FAD47D;"></i>
+                                Jl. Dr. Mansyur No. 39, Medan
+                            </div>
+                        </a>
+                        <button class="btn btn-light w-100 fw-bold btn-detail" style="border-radius: 20px; color: #A65A31;" data-menu="Kopi O Peng: Rp 18.000<br>Teh Tarik: Rp 20.000<br>Roti Bakar Srikaya: Rp 15.000" data-jam="Buka: 07.00 - 23.00 WIB"><i class="fas fa-utensils me-2"></i>Lihat Menu & Harga</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-4 col-xl-3 search-item mb-4">
+                <div class="kuliner-card-wrapper">
+                    <img src="images/es-timun.jpg" alt="Es Timun" class="kuliner-img-circle">
+                    <div class="thumbs-up-icon"><i class="fas fa-thumbs-up"></i></div>
+                    <div class="kuliner-card-body">
+                        <div class="card-food-title">Es Timun</div>
+                        <div class="card-shop-name">Aceh Corner</div>
+                        <a href="https://www.google.com/maps/search/?api=1&query=Aceh+Corner+Medan" target="_blank" style="text-decoration: none; color: inherit;">
+                            <div class="card-address mb-3">
+                                <i class="fas fa-map-marker-alt me-1" style="color: #FAD47D;"></i>
+                                Jl. Setia Budi, Tj. Sari, Medan
+                            </div>
+                        </a>
+                        <button class="btn btn-light w-100 fw-bold btn-detail" style="border-radius: 20px; color: #A65A31;" data-menu="Es Timun Serut: Rp 12.000<br>Jus Terong Belanda: Rp 15.000<br>Kopi Aceh: Rp 10.000" data-jam="Buka: 10.00 - 22.00 WIB"><i class="fas fa-utensils me-2"></i>Lihat Menu & Harga</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-4 col-xl-3 search-item mb-4">
+                <div class="kuliner-card-wrapper">
+                    <img src="images/liang-teh.jpg" alt="Liang Teh" class="kuliner-img-circle">
+                    <div class="thumbs-up-icon"><i class="fas fa-thumbs-up"></i></div>
+                    <div class="kuliner-card-body">
+                        <div class="card-food-title">Liang Teh</div>
+                        <div class="card-shop-name">Liang Teh Ayong</div>
+                        <a href="https://www.google.com/maps/search/?api=1&query=Liang+Teh+Ayong+Medan" target="_blank" style="text-decoration: none; color: inherit;">
+                            <div class="card-address mb-3">
+                                <i class="fas fa-map-marker-alt me-1" style="color: #FAD47D;"></i>
+                                Jl. Sumatera, Belawan/Medan Kota
+                            </div>
+                        </a>
+                        <button class="btn btn-light w-100 fw-bold btn-detail" style="border-radius: 20px; color: #A65A31;" data-menu="Liang Teh Botol: Rp 15.000<br>Sari Kacang Hijau: Rp 12.000<br>Es Koteng: Rp 15.000" data-jam="Buka: 17.00 - 00.00 WIB"><i class="fas fa-utensils me-2"></i>Lihat Menu & Harga</button>
+                    </div>
+                </div>
+            </div>
+            
+        </div>
+    </div>
+
+    <footer class="text-white text-center text-lg-start mt-auto" style="background-color: var(--card-brown-bg); border-top: 5px solid white;">
+        <div class="container p-4">
+            <div class="row">
+                <div class="col-lg-6 col-md-12 mb-4 mb-md-0">
+                    <h5 class="text-uppercase fw-bold" style="color: var(--text-cream);">Helvetia Kuliner</h5>
+                    <p style="color: #eee; font-size: 0.9rem;">
+                        Platform direktori kuliner terbaik di kawasan Medan Helvetia. Temukan rasa, dukung UMKM lokal.
+                    </p>
+                </div>
+
+                <div class="col-lg-3 col-md-6 mb-4 mb-md-0">
+                    <h5 class="text-uppercase fw-bold" style="color: var(--navbar-bg-active);">Kontak</h5>
+                    <ul class="list-unstyled mb-0" style="font-size: 0.9rem;">
+                        <li><i class="fas fa-envelope me-2"></i> admin@helvetia.com</li>
+                        <li><i class="fas fa-phone me-2"></i> +62 821-7389-2205</li>
+                    </ul>
+                </div>
+
+                <div class="col-lg-3 col-md-6 mb-4 mb-md-0">
+                    <h5 class="text-uppercase fw-bold" style="color: var(--navbar-bg-active);">Ikuti Kami</h5>
+                    <div>
+                        <a href="#" class="text-white me-3"><i class="fab fa-facebook-f fa-lg"></i></a>
+                        <a href="#" class="text-white me-3"><i class="fab fa-instagram fa-lg"></i></a>
+                        <a href="#" class="text-white me-3"><i class="fab fa-tiktok fa-lg"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="text-center p-3" style="background-color: rgba(0, 0, 0, 0.2);">
+            © 2026 Copyright: <span style="color: var(--navbar-bg-active);">Helvetia Kuliner Team</span>
+        </div>
+    </footer>
+
+    <div class="modal fade" id="menuModal" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content" style="border-radius: 20px; border: 4px solid #A65A31; background-color: #FFF8E7;">
+                <div class="modal-header" style="border-bottom: 2px solid #A65A31;">
+                    <h5 class="modal-title fw-bold" id="modalTitle" style="color: #8B4513;">Nama Makanan</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body text-center">
+                    <img id="modalImage" src="" class="img-fluid rounded mb-3" style="max-height: 200px; border: 3px solid white; box-shadow: 0 4px 10px rgba(0,0,0,0.2);">
+                    <h4 id="modalShop" class="fw-bold mb-3" style="color: #A65A31;">Nama Toko</h4>
+                    <div class="text-start px-3 py-2" style="background: white; border-radius: 10px; border: 1px dashed #A65A31;">
+                        <h6 class="fw-bold text-decoration-underline mb-2">Daftar Menu & Harga:</h6>
+                        <p id="modalMenu" class="mb-2" style="font-family: monospace; font-size: 1rem; color: #333; line-height: 1.6;"></p>
+                        <hr>
+                        <p id="modalJam" class="fw-bold text-success mb-0"><i class="far fa-clock me-2"></i>Buka: 08.00 - 22.00</p>
+                    </div>
+                </div>
+                <div class="modal-footer" style="border-top: none;">
+                    <button type="button" class="btn btn-secondary w-100" data-bs-dismiss="modal" style="background-color: #8B4513; border: none; border-radius: 15px;">Tutup</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script> 
+    <script src="script.js"></script>
+</body>
+</html>

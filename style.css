@@ -1,0 +1,370 @@
+/* --- VARIABEL WARNA & GLOBAL --- */
+:root {
+    /* Background Cream */
+    --body-bg: #FFF8E7; 
+    
+    /* Warna Header & Kartu */
+    --header-bg-start: #a34100; 
+    --header-bg-end: #de7d27;
+    --header-border-color: #ffffff; 
+    --card-brown-bg: #A65A31;
+    --text-cream: #FFF8E7;
+}
+
+body {
+    font-family: 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+    background-color: var(--body-bg);
+    
+    /* Pola titik-titik samar */
+    background-image: radial-gradient(#d4af37 0.8px, transparent 0.8px), radial-gradient(#d4af37 0.8px, var(--body-bg) 0.8px);
+    background-size: 30px 30px;
+    background-position: 0 0, 15px 15px;
+    
+    color: #333;
+    padding-bottom: 0;
+    overflow-x: hidden; 
+
+    /* Footer Sticky */
+    min-height: 100vh;      
+    display: flex;          
+    flex-direction: column; 
+}
+
+footer {
+    margin-top: auto; 
+}
+
+/* --- NAVBAR & HEADER --- */
+.navbar {
+    padding-top: 1rem;
+    padding-bottom: 1rem;
+    background: linear-gradient(to right, var(--header-bg-start), var(--header-bg-end));
+    border-bottom: 5px solid var(--header-border-color); 
+    box-shadow: 0 4px 10px rgba(0,0,0,0.15); 
+    margin-bottom: 30px; 
+}
+
+/* Logo */
+.navbar-brand-box {
+    background-color: var(--text-cream);
+    color: var(--card-brown-bg);
+    padding: 8px 20px;
+    border-radius: 15px;
+    font-weight: bold;
+    font-size: 2.3rem;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+/* Link Navigasi */
+.navbar-nav .nav-link {
+    color: var(--text-cream) !important;
+    font-weight: 700;
+    margin: 0 5px;
+    padding-bottom: 5px;
+    border-bottom: 6px solid transparent; 
+    transition: all 0.3s ease;
+    font-size: 1.5rem;
+}
+
+.navbar-nav .nav-link:hover,
+.navbar-nav .nav-link.active {
+    border-bottom-color: #FAD47D; 
+}
+
+/* Toggler & Search */
+.navbar-toggler { border-color: var(--text-cream); }
+.navbar-toggler-icon {
+    background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3e%3cpath stroke='rgba(255, 248, 231, 1)' stroke-linecap='round' stroke-miterlimit='10' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e");
+}
+
+.search-box-container { position: relative; }
+.search-box {
+    border-radius: 25px;
+    padding-right: 40px; 
+    border: 2px solid #5A3A22;
+    background-color: var(--text-cream);
+}
+.search-mic-icon {
+    position: absolute;
+    right: 15px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #5A3A22;
+    pointer-events: auto; 
+    cursor: pointer;      
+    z-index: 10;          
+    transition: color 0.3s; 
+}
+.search-mic-icon:hover {
+    color: #de7d27; 
+    transform: translateY(-50%) scale(1.2); 
+}
+
+/* --- JUDUL & HERO --- */
+.hero-title {
+    color: #8B4513; 
+    font-weight: 800;
+    font-size: 3rem;
+    animation: fadeInUp 1.2s ease-out forwards;
+}
+
+.page-title {
+    color: #8B4513;
+    font-weight: 800;
+    font-size: 2.5rem;
+    margin-bottom: 40px;
+    margin-top: 20px;
+    animation: fadeInUp 1.2s ease-out forwards;
+}
+
+.hero-Image-large img {
+    border-radius: 25px;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+    object-fit: cover;
+    height: 450px; 
+    width: 100%;
+    animation: fadeInUp 1.5s ease-out forwards;
+}
+
+.hero-small-images img {
+    border-radius: 20px;
+    object-fit: cover;
+    height: 150px; 
+    width: 100%;
+}
+
+/* 1. Update Wrapper (Biar kepala gambar muat) */
+.kuliner-card-wrapper {
+    /* Layout */
+    margin-top: 40px; /* DITAMBAH: dari 60px jadi 110px biar gambar besar muat */
+    margin-bottom: 10px;
+    position: relative;
+    
+    /* Flexbox untuk Rata Tengah */
+    display: flex;
+    flex-direction: column;
+    align-items: center; 
+    
+    /* Styling Dasar */
+    background: transparent; 
+    transition: transform 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    z-index: 1;
+}
+
+/* 2. Update Gambar (Diperbesar & Posisi) */
+.kuliner-img-circle {
+    width: 210px;   /* UPDATE: Diperbesar dari 170px */
+    height: 210px;  /* UPDATE: Diperbesar dari 170px */
+    object-fit: cover;
+    border-radius: 50%; 
+    
+    /* Posisi & Layering */
+    position: relative; 
+    z-index: 10; 
+    margin-bottom: -105px; /* UPDATE: Setengah dari tinggi gambar (biar masuk separuh) */
+    
+    /* Estetika */
+    border: 6px solid var(--text-cream); /* Border ditebalkan dikit */
+    background-color: #fff;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.25);
+    transition: 0.5s;
+}
+
+/* 3. Update Ikon Jempol (Nempel di Kanan Bawah Gambar) */
+.thumbs-up-icon {
+    position: absolute;
+    /* Trik centering relative terhadap gambar */
+    top: 160px;      /* Atur ketinggian biar pas di bawah gambar */
+    left: 50%;       /* Mulai dari tengah kartu */
+    margin-left: 65px; /* Geser ke kanan (Setengah lebar gambar - sedikit offset) */
+    
+    background-color: var(--card-brown-bg);
+    border: 3px solid var(--text-cream);
+    border-radius: 50%;
+    width: 50px;     /* Sedikit diperbesar biar imbang sama gambar */
+    height: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 12;     /* Harus lebih tinggi dari gambar (z-index 10) */
+    color: var(--text-cream);
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+    font-size: 1.2rem;
+}
+
+/* 4. Update Card Body (Biar teks gak ketutupan gambar) */
+.kuliner-card-body {
+    background-color: var(--card-brown-bg);
+    color: var(--text-cream);
+    text-align: center;
+    width: 100%;
+    
+    /* UPDATE PADDING: Ditambah biar judul turun ke bawah */
+    padding-top: 130px; /* Dari 100px jadi 130px */
+    padding-bottom: 30px;
+    padding-left: 20px;
+    padding-right: 20px;
+    
+    border-radius: 30px;
+    box-shadow: 0 15px 35px rgba(166, 90, 49, 0.3);
+    
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    min-height: 300px; /* Tinggi minimal ditambah sedikit */
+}
+
+/* Tipografi Kartu */
+.card-food-title {
+    font-weight: 800;
+    font-size: 1.6rem;
+    margin-bottom: 5px;
+}
+.card-shop-name {
+    font-weight: 700;
+    font-size: 1.1rem;
+    color: #FAD47D;
+    text-transform: uppercase; 
+    margin-bottom: 10px;
+}
+.card-address {
+    font-size: 0.95rem;
+    opacity: 0.9; 
+    margin-bottom: 15px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+}
+
+/* --- HALAMAN PROMOSI --- */
+.promo-container {
+    background-color: white;
+    border-radius: 25px;
+    padding: 40px;
+    box-shadow: 0 15px 30px rgba(0,0,0,0.1);
+}
+.form-section-title {
+    text-align: center;
+    font-weight: 700;
+    margin-bottom: 20px;
+    color: #333;
+    font-size: 1.1rem;
+}
+.promo-form-control {
+    border-radius: 20px; 
+    padding: 10px 15px;
+    background-color: #F2F2F2;
+    border: 1px solid #ddd;
+    margin-bottom: 15px;
+    font-size: 1rem;
+}
+
+/* --- ANIMASI --- */
+@keyframes fadeInUp {
+    from { opacity: 0; transform: translateY(60px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.reveal-item {
+    opacity: 0; 
+    transform: translateY(60px); 
+    transition: all 0.8s ease-out; 
+}
+.reveal-item.active {
+    opacity: 1; 
+    transform: translateY(0); 
+}
+
+/* Modal Animation */
+.modal-content { animation: zoomIn 0.3s ease-out; }
+@keyframes zoomIn {
+    from { opacity: 0; transform: scale(0.8); }
+    to { opacity: 1; transform: scale(1); }
+}
+
+/* --- FITUR A++ (GACHA, STATUS, FILTER) --- */
+
+/* 1. Tombol Gacha */
+.gacha-btn {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    width: 70px;
+    height: 70px;
+    background: linear-gradient(135deg, #ffd900, #FFA500);
+    color: #fff;
+    border-radius: 50%;
+    border: 4px solid #fff;
+    box-shadow: 0 10px 25px rgba(255, 165, 0, 0.5);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 30px;
+    cursor: pointer;
+    z-index: 9999;
+    transition: all 0.3s cubic-bezier(0.68, -0.55, 0.27, 1.55);
+    animation: pulseGacha 2s infinite;
+}
+.gacha-btn:hover {
+    transform: scale(1.1) rotate(15deg);
+    box-shadow: 0 15px 35px rgba(249, 193, 7, 0.7);
+}
+.gacha-tooltip {
+    position: absolute;
+    right: 85px;
+    background: #333;
+    color: white;
+    padding: 5px 12px;
+    border-radius: 5px;
+    font-size: 0.8rem;
+    white-space: nowrap;
+    opacity: 0;
+    transition: 0.3s;
+    pointer-events: none;
+}
+.gacha-btn:hover .gacha-tooltip { opacity: 1; right: 90px; }
+@keyframes pulseGacha {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.05); }
+    100% { transform: scale(1); }
+}
+
+/* 2. Badge Status (BUKA/TUTUP) */
+.status-badge {
+    position: absolute;
+    top: 50px; /* Posisi disesuaikan agar tidak nabrak gambar */
+    left: 20px;
+    padding: 5px 12px;
+    border-radius: 20px;
+    font-size: 0.75rem;
+    font-weight: 800;
+    color: white;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    z-index: 15;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+.status-open { background: linear-gradient(45deg, #28a745, #20c997); }
+.status-closed { background: linear-gradient(45deg, #e73841, #bf223c); }
+
+/* 3. Tombol Filter */
+.btn-filter-toggle {
+    background-color: white;
+    border: 2px solid #A65A31;
+    color: #A65A31;
+    padding: 8px 20px;
+    border-radius: 50px;
+    font-weight: 600;
+    transition: 0.3s;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+}
+.btn-filter-toggle:hover, .btn-filter-toggle.active {
+    background-color: #A65A31;
+    color: white;
+}

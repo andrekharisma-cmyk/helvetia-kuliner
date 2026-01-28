@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Helvetia Kuliner - Promosi</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        /* CSS Tambahan Khusus Halaman Promosi */
+        .benefit-card {
+            background: white;
+            border-radius: 15px;
+            padding: 20px;
+            text-align: center;
+            transition: transform 0.3s;
+            border-bottom: 4px solid var(--card-brown-bg);
+            height: 100%;
+        }
+        .benefit-card:hover {
+            transform: translateY(-5px);
+        }
+        .benefit-icon {
+            font-size: 3rem;
+            color: #de7d27;
+            margin-bottom: 15px;
+        }
+        .form-control:focus, .form-select:focus {
+            border-color: #A65A31;
+            box-shadow: 0 0 0 0.2rem rgba(166, 90, 49, 0.25);
+        }
+        /* Custom File Upload Styling */
+        .custom-file-upload {
+            border: 2px dashed #A65A31;
+            display: inline-block;
+            padding: 6px 12px;
+            cursor: pointer;
+            width: 100%;
+            text-align: center;
+            border-radius: 10px;
+            background: #FFF8E7;
+            color: #A65A31;
+            font-weight: bold;
+        }
+    </style>
+</head>
+
+<body class="d-flex flex-column min-vh-100">
+
+    <nav class="navbar navbar-expand-lg sticky-top" style="background: linear-gradient(90deg, #a34100, #de7d27); box-shadow: 0 4px 15px rgba(0,0,0,0.1);">
+        <div class="container">
+            <a class="navbar-brand text-white fw-bold fs-3" href="index.html">
+                <i class="fas fa-utensils me-2"></i>Helvetia Kuliner
+            </a>
+            
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon" style="filter: invert(1);"></span>
+            </button>
+            
+            <div class="collapse navbar-collapse justify-content-center" id="navbarNav">
+                <ul class="navbar-nav">
+                    <li class="nav-item"><a class="nav-link text-white opacity-75 hover-white" href="index.html">Beranda</a></li>
+                    <li class="nav-item"><a class="nav-link text-white opacity-75 hover-white" href="makanan.html">Makanan</a></li>
+                    <li class="nav-item"><a class="nav-link text-white opacity-75 hover-white" href="minuman.html">Minuman</a></li>
+                    <li class="nav-item"><a class="nav-link text-white opacity-75 hover-white" href="dessert.html">Dessert</a></li>
+                    <li class="nav-item"><a class="nav-link text-white fw-semibold active" href="promosi.html">Promosi</a></li>
+                </ul>
+            </div>
+            
+            <div class="ms-auto d-none d-lg-block">
+                <a href="promosi.html" class="btn text-white fw-bold px-4 py-2 shadow-sm" 
+                   style="background-color: #A65A31; border-radius: 50px; font-size: 1.1rem; border: 2px solid white;">
+                    <i class="fas fa-store me-2"></i> Gabung Mitra Usaha
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container mt-5 mb-5">
+        
+        <div class="text-center mb-5">
+            <h1 class="fw-bold" style="color: #5A3A22;">Gabung Komunitas Kuliner Helvetia 🚀</h1>
+            <p class="lead" style="color: #666;">Promosikan usaha Anda secara <b>GRATIS</b> dan jangkau ribuan pelanggan lokal.</p>
+        </div>
+
+        <div class="row mb-5 g-4">
+            <div class="col-md-4">
+                <div class="benefit-card shadow-sm">
+                    <i class="fas fa-users benefit-icon"></i>
+                    <h5 class="fw-bold">Jangkauan Luas</h5>
+                    <p class="text-muted small">Usaha Anda akan dilihat oleh ribuan warga Helvetia dan sekitarnya setiap hari.</p>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="benefit-card shadow-sm">
+                    <i class="fas fa-search-location benefit-icon"></i>
+                    <h5 class="fw-bold">Mudah Ditemukan</h5>
+                    <p class="text-muted small">Terintegrasi langsung dengan Google Maps & fitur pencarian pintar kami.</p>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="benefit-card shadow-sm">
+                    <i class="fas fa-wallet benefit-icon"></i>
+                    <h5 class="fw-bold">100% Gratis</h5>
+                    <p class="text-muted small">Tidak ada biaya pendaftaran atau komisi. Murni dukungan untuk UMKM.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="card shadow-lg border-0" style="border-radius: 20px; overflow: hidden;">
+            <div class="card-header text-white text-center py-3" style="background: var(--header-bg-start);">
+                <h4 class="mb-0 fw-bold"><i class="fas fa-edit me-2"></i>Formulir Pendaftaran Mitra</h4>
+            </div>
+            <div class="card-body p-4" style="background-color: white;">
+                <form id="promoForm">
+                    <div class="row g-4">
+                        
+                        <div class="col-md-4">
+                            <h6 class="fw-bold text-decoration-underline mb-3" style="color: #A65A31;">👤 Data Pemilik</h6>
+                            <div class="mb-3">
+                                <label class="form-label small fw-bold">Nama Pemilik</label>
+                                <input type="text" class="form-control" placeholder="Nama Lengkap" required>
+                            </div>
+                            <div class="mb-3">
+                                <label class="form-label small fw-bold">WhatsApp Aktif</label>
+                                <div class="input-group">
+                                    <span class="input-group-text bg-light text-success fw-bold">+62</span>
+                                    <input type="number" class="form-control" placeholder="812xxx" required>
+                                </div>
+                            </div>
+                            <div class="mb-3">
+                                <label class="form-label small fw-bold">Email (Opsional)</label>
+                                <input type="email" class="form-control" placeholder="contoh@gmail.com">
+                            </div>
+                        </div>
+
+                        <div class="col-md-4" style="border-left: 1px solid #eee;">
+                            <h6 class="fw-bold text-decoration-underline mb-3" style="color: #A65A31;">🏪 Detail Usaha</h6>
+                            <div class="mb-3">
+                                <label class="form-label small fw-bold">Nama Usaha</label>
+                                <input type="text" class="form-control" placeholder="Cth: Mie Balap Bang Jago" required>
+                            </div>
+                            <div class="mb-3">
+                                <label class="form-label small fw-bold">Kategori</label>
+                                <select class="form-select">
+                                    <option selected>Pilih Kategori...</option>
+                                    <option value="1">Makanan Berat</option>
+                                    <option value="2">Minuman</option>
+                                    <option value="3">Dessert / Jajanan</option>
+                                </select>
+                            </div>
+                            <div class="mb-3">
+                                <label class="form-label small fw-bold">Alamat Lengkap</label>
+                                <textarea class="form-control" rows="3" placeholder="Jl. Melati No. 10..."></textarea>
+                            </div>
+                        </div>
+
+                        <div class="col-md-4" style="border-left: 1px solid #eee;">
+                            <h6 class="fw-bold text-decoration-underline mb-3" style="color: #A65A31;">📸 Media & Lokasi</h6>
+                            <div class="mb-3">
+                                <label class="form-label small fw-bold">Link Google Maps</label>
+                                <input type="url" class="form-control" placeholder="https://maps.google.com/...">
+                            </div>
+                            <div class="mb-3">
+                                <label class="form-label small fw-bold">Upload Foto Menu/Lokasi</label>
+                                <label class="custom-file-upload">
+                                    <input type="file" style="display: none;">
+                                    <i class="fas fa-cloud-upload-alt me-2"></i> Pilih Foto
+                                </label>
+                                <small class="text-muted d-block mt-1" style="font-size: 0.75rem;">Format JPG/PNG, Max 2MB</small>
+                            </div>
+                            <div class="form-check mt-4">
+                                <input class="form-check-input" type="checkbox" id="agreeCheck" required>
+                                <label class="form-check-label small" for="agreeCheck">
+                                    Saya menyetujui Syarat & Ketentuan Helvetia Kuliner.
+                                </label>
+                            </div>
+                        </div>
+
+                    </div>
+
+                    <div class="text-center mt-4">
+                        <button type="submit" class="btn btn-lg fw-bold px-5 text-white" 
+                                style="background-color: #A65A31; border-radius: 50px; box-shadow: 0 4px 10px rgba(166, 90, 49, 0.4);">
+                            <i class="fas fa-paper-plane me-2"></i>Daftarkan Usaha Saya
+                        </button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <footer class="text-white text-center text-lg-start mt-auto" style="background-color: var(--card-brown-bg); border-top: 5px solid white;">
+        <div class="container p-4">
+            <div class="row">
+                <div class="col-lg-6 col-md-12 mb-4 mb-md-0">
+                    <h5 class="text-uppercase fw-bold" style="color: var(--text-cream);">Helvetia Kuliner</h5>
+                    <p style="color: #eee; font-size: 0.9rem;">
+                        Platform direktori kuliner terbaik di kawasan Medan Helvetia. Temukan rasa, dukung UMKM lokal.
+                    </p>
+                </div>
+
+                <div class="col-lg-3 col-md-6 mb-4 mb-md-0">
+                    <h5 class="text-uppercase fw-bold" style="color: var(--navbar-bg-active);">Kontak</h5>
+                    <ul class="list-unstyled mb-0" style="font-size: 0.9rem;">
+                        <li><i class="fas fa-envelope me-2"></i> admin@helvetia.com</li>
+                        <li><i class="fas fa-phone me-2"></i> +62 821-7389-2205</li>
+                    </ul>
+                </div>
+
+                <div class="col-lg-3 col-md-6 mb-4 mb-md-0">
+                    <h5 class="text-uppercase fw-bold" style="color: var(--navbar-bg-active);">Ikuti Kami</h5>
+                    <div>
+                        <a href="#" class="text-white me-3"><i class="fab fa-facebook-f fa-lg"></i></a>
+                        <a href="#" class="text-white me-3"><i class="fab fa-instagram fa-lg"></i></a>
+                        <a href="#" class="text-white me-3"><i class="fab fa-tiktok fa-lg"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="text-center p-3" style="background-color: rgba(0, 0, 0, 0.2);">
+            © 2026 Copyright: <span style="color: var(--navbar-bg-active);">Helvetia Kuliner Team</span>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script> 
+    <script src="script.js"></script>
+    
+    <script>
+        document.getElementById('promoForm').addEventListener('submit', function(e) {
+            e.preventDefault(); // Mencegah reload halaman
+            Swal.fire({
+                title: 'Berhasil Terkirim!',
+                text: 'Data usaha Anda sedang kami verifikasi. Tim kami akan menghubungi via WhatsApp.',
+                icon: 'success',
+                confirmButtonColor: '#A65A31',
+                confirmButtonText: 'Mantap!'
+            });
+            this.reset(); // Kosongkan form setelah submit
+        });
+    </script>
+</body>
+</html>
